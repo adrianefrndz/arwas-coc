@@ -1,11 +1,8 @@
 import hero from "../../assets/hero.jpg";
 export default function HeroSection() {
-  const churchAddress = "Your Church Name, City, Province";
-
   const handleGetDirections = () => {
-    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-      churchAddress
-    )}`;
+    const mapsUrl =
+      "https://www.google.com/maps/place/Church+of+Christ+at+Arwas,+Bani,+Pangasinan/@16.2043425,119.8658188,17z/data=!3m1!4b1!4m6!3m5!1s0x3393c7591e6a5a7b:0x8a85b2b82fed5725!8m2!3d16.2043425!4d119.8658188!16s%2Fg%2F11swf3vfpp?entry=ttu&g_ep=EgoyMDI2MDEwNi4wIKXMDSoKLDEwMDc5MjA2OUgBUAM%3D";
     window.open(mapsUrl, "_blank");
   };
 

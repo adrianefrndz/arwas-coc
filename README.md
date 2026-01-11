@@ -1,69 +1,144 @@
-# React + TypeScript + Vite
+# Arwas Church of Christ Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and official website for **Arwas Church of Christ (COC)**. This project serves as the church’s online presence, providing basic information, announcements, location, and contact details. It is lightweight, responsive, and deployed using Firebase Hosting.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Website
 
-## Expanding the ESLint configuration
+- **URL:** [https://arwas-coc.web.app](https://arwas-coc.web.app)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## What This Website Includes
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+- Church information (About, Officers, Ministries)
+- Announcements and updates
+- Events and activities
+- Google Maps location / directions
+- Contact / subscription section
+- Responsive design (mobile & desktop)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## Technologies Used
+
+- **React** (with TypeScript)
+- **Vite** (build tool)
+- **Firebase Hosting** (live deployment)
+- **CSS / Tailwind CSS** (styling)
+
+---
+
+## Basic Project Structure
+
+```
+arwas-coc/
+├── public/          # Static files
+├── src/             # React source code
+├── .env             # Environment variables
+├── firebase.json    # Firebase hosting config
+├── vite.config.ts   # Vite configuration
+└── package.json     # Dependencies & scripts
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## How I Ran the Project Locally
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Install dependencies:
+
+```bash
+npm install
 ```
+
+2. Start the development server:
+
+```bash
+npm run dev
+```
+
+3. Open in browser:
+
+```
+http://localhost:5173
+```
+
+---
+
+## How I Connected This to Firebase (Live Server)
+
+These are the **exact steps** used to deploy the site to Firebase Hosting:
+
+### 1️. Install Firebase CLI
+
+```bash
+npm install -g firebase-tools
+```
+
+### 2️. Login to Firebase
+
+```bash
+firebase login
+```
+
+### 3️. Initialize Firebase in the Project
+
+```bash
+firebase init
+```
+
+Selected options:
+
+- Hosting: Yes
+- Use existing Firebase project
+- Public directory: `dist`
+- Configure as a single-page app (SPA): Yes
+- Automatic builds & deploys: No
+
+---
+
+### 4️. Build the Project
+
+```bash
+npm run build
+```
+
+This creates the `dist/` folder used by Firebase Hosting.
+
+---
+
+### 5️. Deploy to Firebase
+
+```bash
+firebase deploy
+```
+
+After deployment, Firebase provides the live URL:
+
+```
+https://arwas-coc.web.app
+```
+
+---
+
+## Google Maps
+
+The website includes a "Get Directions" feature that opens Google Maps in a new tab to help visitors locate the church easily.
+
+---
+
+## Purpose of This Project
+
+- Provide an official online presence for Arwas Church of Christ
+- Share accurate and updated church information
+- Help visitors locate and connect with the church
+
+---
+
+## Author
+
+**Adriane Fernandez**
+Web Developer
+
+---
